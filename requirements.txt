@@ -1,0 +1,8 @@
+scikit-learn
+rank-bm25
+fastapi
+httpx
+pytest
+torch
+numpy
+# optional: anthropic (only if you want LLM-written answers)
