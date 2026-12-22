@@ -1,0 +1,8 @@
+{
+ "n_loans": 20000,
+ "default_rate": 0.187,
+ "epochs_run": 26,
+ "val_auc_best": 0.79,
+ "test_auc_logistic": 0.744,
+ "test_auc_pytorch": 0.743
+}
